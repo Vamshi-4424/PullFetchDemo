@@ -1,1 +1,2 @@
 Welcome to the Git Practical
+This line is added directly on GitHub
